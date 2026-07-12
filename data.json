@@ -1,0 +1,101 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "username": "admin",
+      "email": "v.katare91@gmail.com",
+      "password": "admin",
+      "role": "admin",
+      "createdAt": "2026-07-12T07:44:58.554Z"
+    },
+    {
+      "id": "user-1",
+      "username": "ram_sharma",
+      "email": "ram@bhaktisangam.com",
+      "password": "password123",
+      "role": "user",
+      "createdAt": "2026-07-12T07:44:58.556Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log-1",
+      "email": "ram@bhaktisangam.com",
+      "action": "User Registered",
+      "timestamp": "2026-07-12T07:44:58.556Z"
+    },
+    {
+      "id": "log-2",
+      "email": "ram@bhaktisangam.com",
+      "action": "Logged In",
+      "timestamp": "2026-07-12T07:44:58.556Z"
+    },
+    {
+      "id": "log-3",
+      "email": "v.katare91@gmail.com",
+      "action": "Admin logged in (default account)",
+      "timestamp": "2026-07-12T07:44:58.556Z"
+    }
+  ],
+  "queries": [
+    {
+      "id": "q-1",
+      "email": "ram@bhaktisangam.com",
+      "name": "Ram Sharma",
+      "question": "What is the spiritual significance of lighting 5 ghee diyas during evening prayer?",
+      "category": "Rituals & Pujas",
+      "status": "Answered",
+      "answer": "Lighting 5 ghee diyas represents the purification of the five elements (Pancha Tattva): Earth, Water, Fire, Air, and Ether. It invokes divine energy to dispel inner darkness and fills the environment with Sattvic (pure) vibrations. Doing this in the evening welcomes Goddess Lakshmi into the home.",
+      "createdAt": "2026-07-12T07:44:58.556Z"
+    },
+    {
+      "id": "q-2",
+      "email": "guest@bhaktisangam.com",
+      "name": "Anjali Gupta",
+      "question": "I have Manglik Dosha in my chart. Can you recommend a powerful Puja to neutralize its negative effects on marriage?",
+      "category": "Astrology",
+      "status": "Pending",
+      "answer": "",
+      "createdAt": "2026-07-12T07:44:58.556Z"
+    }
+  ],
+  "feedbacks": [
+    {
+      "id": "f-1",
+      "name": "Suresh Patel",
+      "email": "suresh.patel@gmail.com",
+      "rating": 5,
+      "comment": "I booked the Maha Mrityunjaya Jaap Vidhi through Bhakti ka Sangam. The coordination was seamless, the Pandit ji was extremely knowledgeable, and the online video telecast of the sankalp was beautiful. Highly recommended!",
+      "createdAt": "2026-07-12T07:44:58.556Z"
+    },
+    {
+      "id": "f-2",
+      "name": "Priya Iyer",
+      "email": "priya.iyer@live.com",
+      "rating": 4,
+      "comment": "The mythology blog articles are beautifully written, especially the explanation of Samudra Manthan. Truly insightful and highly authentic.",
+      "createdAt": "2026-07-12T07:44:58.556Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "b-1",
+      "email": "ram@bhaktisangam.com",
+      "name": "Ram Sharma",
+      "packageName": "Maha Mrityunjaya Puja",
+      "packageType": "pooja",
+      "price": 5100,
+      "bookingDetails": {
+        "date": "2026-07-20",
+        "gothra": "Kashyap",
+        "rashi": "Mesh",
+        "birthPlace": "Varanasi",
+        "notes": "Praying for family health and recovery of my father."
+      },
+      "status": "Confirmed",
+      "txId": "TXN_774910283",
+      "createdAt": "2026-07-12T07:44:58.556Z"
+    }
+  ],
+  "customBlogs": []
+}
