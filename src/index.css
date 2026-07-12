@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-cinzel: "Cinzel", serif;
+  --font-sans: "Inter", sans-serif;
+  --color-saffron-50: #fffcf5;
+  --color-saffron-100: #fff2db;
+  --color-saffron-200: #fedca8;
+  --color-saffron-300: #fdbd6b;
+  --color-saffron-400: #fb9631;
+  --color-saffron-500: #f5710f;
+  --color-saffron-600: #dc5006;
+  --color-saffron-700: #b73807;
+  --color-saffron-800: #912c0b;
+  --color-saffron-900: #75250c;
+  --color-gold-50: #fbf9ef;
+  --color-gold-100: #f4efd2;
+  --color-gold-200: #e8db9f;
+  --color-gold-300: #d8c165;
+  --color-gold-400: #c9a738;
+  --color-gold-500: #b88f24;
+  --color-gold-600: #99711c;
+  --color-gold-700: #7a5417;
+  --color-gold-800: #5c3e14;
+  --color-gold-900: #422d0f;
+}
+
+/* Custom Devotional Styles */
+body {
+  background-color: #4A0E0E;
+  color: #F5F5DC;
+  font-family: var(--font-serif);
+}
+
+/* Diya glow animation */
+@keyframes flameGlow {
+  0%, 100% {
+    transform: scale(1) rotate(-45deg);
+    filter: drop-shadow(0 0 6px #FF9933) drop-shadow(0 0 16px #FFD700);
+  }
+  50% {
+    transform: scale(1.15) rotate(-42deg) translate(-1px, -1px);
+    filter: drop-shadow(0 0 8px #FFD700) drop-shadow(0 0 20px #FF9933);
+  }
+}
+
+.diya-flame {
+  animation: flameGlow 2.5s infinite ease-in-out;
+  transform-origin: bottom right;
+}
+
+/* Sanskrit border pattern effect */
+.border-sanskrit {
+  border-image: linear-gradient(to right, #FFD700, #FF9933, #FFD700) 1;
+}
+
+/* Custom scrollbar to match the temple theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #2D0909;
+}
+::-webkit-scrollbar-thumb {
+  background: #FFD700;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF9933;
+}

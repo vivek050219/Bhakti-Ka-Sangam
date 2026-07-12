@@ -1,0 +1,6 @@
+{
+  "name": "Bhakti ka Sangam",
+  "description": "A spiritual Hindu mythology and devotional platform offering Pujas, Vidhis, Astrology services, Kundali calculations, and mythology stories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
